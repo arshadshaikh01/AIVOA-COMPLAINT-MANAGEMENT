@@ -1,0 +1,14 @@
+CUSTOMER COMPLAINT REPORT - FINISHED DOSAGE FORM (FDF)
+Complaint Date: 2026-10-06
+Complaint Source: Hospital / Pharmacy
+Customer Name: St. Jude Regional Hospital Central Pharmacy
+Product Name: Paracetamol Infusion 10mg/mL
+Product Strength/Grade: 1000 mg / 100 mL IV Infusion
+Batch/Lot Number: PAR-2026-4412
+Manufacturing Date: 2026-06-15
+Expiry Date: 2028-06-14
+Quantity Affected: 120 vials
+Complaint Type: Product Quality
+
+DEFECT DETAILS:
+Hospital nursing staff on ICU Ward B observed abnormal yellowing discoloration and fine particulate precipitation in 12 glass vials of Paracetamol 10mg/mL IV solution prior to patient administration. Storage was maintained at validated 20°C-25°C. No patient received the discolored infusion; zero adverse events recorded. Requesting investigation into potential oxidation or container closure integrity failure.

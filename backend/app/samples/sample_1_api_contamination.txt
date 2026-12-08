@@ -1,0 +1,14 @@
+URGENT COMPLAINT NOTICE - QUALITY ASSURANCE
+Complaint Date: 2026-10-05
+Complaint Source: Email
+Customer Name: BioMed Formulations Inc. (Boston Facility, USA)
+Product Name: Amoxicillin Trihydrate API
+Product Strength/Grade: Compact Grade (USP/BP)
+Batch/Lot Number: AMX-2026-089A
+Manufacturing Date: 2026-04-12
+Expiry Date: 2029-04-11
+Quantity Affected: 250 kg
+Complaint Type: Contamination
+
+COMPLAINT DESCRIPTION:
+During receiving inspection and raw material sampling at our Boston formulation facility (Line 2), our Quality Control chemists observed dark metallic specks and brown moisture clumping inside fiber drums #03 through #07 out of 10 delivered drums (500 kg total). Preliminary microscopy revealed metallic particulate contamination (~150-300 microns). This API batch cannot be released into commercial capsulation due to contamination risk and has been placed on QC Hold. Requesting immediate Root Cause Investigation and CAPA report.
