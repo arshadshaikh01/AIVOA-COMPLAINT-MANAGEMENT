@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: aivoa-qms-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_PRIMARY_MODEL
+        value: gemma2-9b-it
+      - key: GROQ_FALLBACK_MODEL
+        value: llama-3.3-70b-versatile
